@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-21 07:24",
+ "updated": "2026-12-23 07:29",
  "items": [
   {
    "id": "mrhsia-busan-m",
@@ -8,12 +8,12 @@
    "store": "MR.HSIA",
    "url": "https://www.mrhsia.com.tw/products/busan-mens-long-wool-coat",
    "baseline": 2380,
-   "current": 2380,
+   "current": 2798,
    "stock": "有貨",
    "status": "無變化",
    "purchased": true,
    "note": "原價 3180；M/L 各剩 5 件（10/20 早上同 10/16）；已購買",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -30,6 +30,10 @@
     {
      "date": "2026-10-21",
      "price": 2380
+    },
+    {
+     "date": "2026-12-23",
+     "price": 2798
     }
    ],
    "lowest": 2380,
@@ -38,10 +42,10 @@
     {
      "store": "MR.HSIA",
      "url": "https://www.mrhsia.com.tw/products/busan-mens-long-wool-coat",
-     "price": 2380,
+     "price": 2798,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "原價 3180；M/L 各剩 5 件（10/21 早上同 10/20）；已購買",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "原價 3180，現聖誕跨年 88 折 2798（比先前 2380 貴）；M/L 各剩 5 件（12/23 早上）；已購買",
      "history": [
       {
        "date": "2026-10-15",
@@ -58,13 +62,17 @@
       {
        "date": "2026-10-21",
        "price": 2380
+      },
+      {
+       "date": "2026-12-23",
+       "price": 2798
       }
      ]
     }
    ],
    "prevCurrent": 2380,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "bros-te4061-xl",
@@ -78,7 +86,7 @@
    "status": "無變化",
    "purchased": false,
    "note": "原價 1680；unlimited 有貨",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -95,6 +103,10 @@
     {
      "date": "2026-10-21",
      "price": 1380
+    },
+    {
+     "date": "2026-12-23",
+     "price": 1380
     }
    ],
    "lowest": 1380,
@@ -105,8 +117,8 @@
      "url": "https://www.bros.com.tw/products/te4061",
      "price": 1380,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "原價 1680；unlimited 有貨（10/21）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "原價 1680；不限量供應、未標售完（12/23）",
      "history": [
       {
        "date": "2026-10-15",
@@ -123,13 +135,17 @@
       {
        "date": "2026-10-21",
        "price": 1380
+      },
+      {
+       "date": "2026-12-23",
+       "price": 1380
       }
      ]
     }
    ],
    "prevCurrent": 1380,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "bros-te0831-2xl",
@@ -143,7 +159,7 @@
    "status": "無變化",
    "purchased": false,
    "note": "原價 1180；黑/軍綠/藏青；unlimited 有貨",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -160,6 +176,10 @@
     {
      "date": "2026-10-21",
      "price": 880
+    },
+    {
+     "date": "2026-12-23",
+     "price": 880
     }
    ],
    "lowest": 880,
@@ -170,8 +190,8 @@
      "url": "https://www.bros.com.tw/products/te0831",
      "price": 880,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "原價 1180；黑/軍綠/藏青；unlimited 有貨（10/21）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "原價 1180；不限量供應、未標售完（12/23）",
      "history": [
       {
        "date": "2026-10-15",
@@ -188,13 +208,17 @@
       {
        "date": "2026-10-21",
        "price": 880
+      },
+      {
+       "date": "2026-12-23",
+       "price": 880
       }
      ]
     }
    ],
    "prevCurrent": 880,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "tixteel-grip-23kgpair",
@@ -203,12 +227,12 @@
    "store": "TUK 官網",
    "url": "https://www.tuk.com.tw/product/tixteel-xt-grip-a-pair-of-23kg/",
    "baseline": 9000,
-   "current": 8800,
+   "current": 8300,
    "stock": "有貨",
-   "status": "無變化",
+   "status": "降價",
    "purchased": false,
    "note": "",
-   "lastChecked": "2026-10-21 07:24",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -225,6 +249,10 @@
     {
      "date": "2026-10-21",
      "price": 8800
+    },
+    {
+     "date": "2026-12-23",
+     "price": 8300
     }
    ],
    "lowest": 7920,
@@ -233,10 +261,10 @@
     {
      "store": "TUK 官網",
      "url": "https://www.tuk.com.tw/product/tixteel-xt-grip-a-pair-of-23kg/",
-     "price": 8800,
+     "price": 8300,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網原價 $9,000，現折約 2%；單買 8800 未達十月餘暉 XT Grip 經典款滿萬9折（10/18–10/27，購物車自動折）門檻，搭配其他 XT Grip 商品滿萬可再 9 折（10/21 早上不變）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "標價 8800；聖誕券 me5ryx0ma0s 滿 5000 折 500（12/15–12/25）後 8300，為計算值，未進購物車驗證；1/1–1/29 改為滿萬折 1000（單買 8800 未達門檻）",
      "history": [
       {
        "date": "2026-10-15",
@@ -253,6 +281,10 @@
       {
        "date": "2026-10-21",
        "price": 8800
+      },
+      {
+       "date": "2026-12-23",
+       "price": 8300
       }
      ]
     },
@@ -261,8 +293,8 @@
      "url": "https://www.tixteel.com/product/xt-grip-a-pair-of-23kg/",
      "price": 9000,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網原價、有貨（12/23）",
      "history": [
       {
        "date": "2026-10-15",
@@ -278,6 +310,10 @@
       },
       {
        "date": "2026-10-21",
+       "price": 9000
+      },
+      {
+       "date": "2026-12-23",
        "price": 9000
       }
      ]
@@ -288,7 +324,7 @@
      "price": 8800,
      "stock": "有貨",
      "lastChecked": "2026-10-21 07:24",
-     "note": "標價 $8,800；目前套券後實付 $8,800（無可用券，免運，計算值）；10/25 試算 $7,650（賣場9.2折上限300＋商城9折上限2000，假設標價不變、券可疊用）；庫存約 30（10/21 07:22）",
+     "note": "12/23 讀不到蝦皮（瀏覽器未登入），此為 2026-10-21 的舊標價 $8,800，現價與套券後實付價未知",
      "history": [
       {
        "date": "2026-10-15",
@@ -327,7 +363,7 @@
    ],
    "prevCurrent": 8800,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "tixteel-grip-33kgpair",
@@ -341,7 +377,7 @@
    "status": "無變化",
    "purchased": false,
    "note": "",
-   "lastChecked": "2026-10-21 07:24",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -358,6 +394,10 @@
     {
      "date": "2026-10-21",
      "price": 11664
+    },
+    {
+     "date": "2026-12-23",
+     "price": 11664
     }
    ],
    "lowest": 11664,
@@ -368,8 +408,8 @@
      "url": "https://www.tuk.com.tw/product/tixteel-xt-grip-a-pair-of-33kg/",
      "price": 11664,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "標價 12960；十月餘暉 XT Grip 經典款滿萬9折（10/18–10/27，購物車自動折）後實付 11664（10/21 早上不變）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "標價 12960；MERRY 12.12 XT Grip 經典款滿萬 9 折（12/14–12/31，購物車自動折）後 11664（計算值）；另有聖誕券折 500（至 12/25），能否和 9 折疊用未驗證",
      "history": [
       {
        "date": "2026-10-15",
@@ -385,6 +425,10 @@
       },
       {
        "date": "2026-10-21",
+       "price": 11664
+      },
+      {
+       "date": "2026-12-23",
        "price": 11664
       }
      ]
@@ -394,8 +438,8 @@
      "url": "https://www.tixteel.com/product/xt-grip-a-pair-of-33kg/",
      "price": 12960,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網原價、有貨（12/23）",
      "history": [
       {
        "date": "2026-10-15",
@@ -411,6 +455,10 @@
       },
       {
        "date": "2026-10-21",
+       "price": 12960
+      },
+      {
+       "date": "2026-12-23",
        "price": 12960
       }
      ]
@@ -421,7 +469,7 @@
      "price": 11664,
      "stock": "低庫存",
      "lastChecked": "2026-10-21 07:24",
-     "note": "標價 $11,664（原價 $12,960，9折）；目前套券後實付 $11,664（無可用券，免運，計算值）；10/25 試算 $10,228（賣場9.2折上限300＋商城9折上限2000，假設標價不變、券可疊用）；低庫存：約 5（數字不完全確定，10/21 07:22）",
+     "note": "12/23 讀不到蝦皮（瀏覽器未登入），此為 2026-10-21 的舊標價 $11,664，現價與套券後實付價未知",
      "history": [
       {
        "date": "2026-10-15",
@@ -444,7 +492,7 @@
    ],
    "prevCurrent": 11664,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "tixteel-grip-43kgpair",
@@ -458,7 +506,7 @@
    "status": "無變化",
    "purchased": false,
    "note": "",
-   "lastChecked": "2026-10-21 07:24",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -475,6 +523,10 @@
     {
      "date": "2026-10-21",
      "price": 14076
+    },
+    {
+     "date": "2026-12-23",
+     "price": 14076
     }
    ],
    "lowest": 14076,
@@ -485,8 +537,8 @@
      "url": "https://www.tuk.com.tw/product/tixteel-xt-grip-a-pair-of-43kg/",
      "price": 14076,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "標價 15640；十月餘暉 XT Grip 經典款滿萬9折（10/18–10/27，購物車自動折）後實付 14076（10/21 早上不變）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "標價 15640；MERRY 12.12 XT Grip 經典款滿萬 9 折（12/14–12/31，購物車自動折）後 14076（計算值）；另有聖誕券折 500（至 12/25），能否和 9 折疊用未驗證",
      "history": [
       {
        "date": "2026-10-15",
@@ -502,6 +554,10 @@
       },
       {
        "date": "2026-10-21",
+       "price": 14076
+      },
+      {
+       "date": "2026-12-23",
        "price": 14076
       }
      ]
@@ -511,8 +567,8 @@
      "url": "https://www.tixteel.com/product/xt-grip-a-pair-of-43kg/",
      "price": 15640,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網原價、有貨（12/23）",
      "history": [
       {
        "date": "2026-10-15",
@@ -528,6 +584,10 @@
       },
       {
        "date": "2026-10-21",
+       "price": 15640
+      },
+      {
+       "date": "2026-12-23",
        "price": 15640
       }
      ]
@@ -538,7 +598,7 @@
      "price": 14076,
      "stock": "低庫存",
      "lastChecked": "2026-10-21 07:24",
-     "note": "標價 $14,076（原價 $15,640，9折）；目前套券後實付 $14,076（無可用券，免運，計算值）；10/25 試算 $12,398（賣場9.2折上限300＋商城9折上限2000，假設標價不變、券可疊用）；低庫存：約 4（數字不完全確定，10/21 07:22）",
+     "note": "12/23 讀不到蝦皮（瀏覽器未登入），此為 2026-10-21 的舊標價 $14,076，現價與套券後實付價未知",
      "history": [
       {
        "date": "2026-10-15",
@@ -561,7 +621,7 @@
    ],
    "prevCurrent": 14076,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "tixteel-grip-53kgpair",
@@ -575,7 +635,7 @@
    "status": "無變化",
    "purchased": false,
    "note": "",
-   "lastChecked": "2026-10-21 07:24",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -592,6 +652,10 @@
     {
      "date": "2026-10-21",
      "price": 17820
+    },
+    {
+     "date": "2026-12-23",
+     "price": 17820
     }
    ],
    "lowest": 17820,
@@ -602,8 +666,8 @@
      "url": "https://www.tuk.com.tw/product/tixteel-xt-grip-a-pair-of-53kg/",
      "price": 17820,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "標價 19800；十月餘暉 XT Grip 經典款滿萬9折（10/18–10/27，購物車自動折）後實付 17820（10/21 早上不變）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "標價 19800；MERRY 12.12 XT Grip 經典款滿萬 9 折（12/14–12/31，購物車自動折）後 17820（計算值）；另有聖誕券折 500（至 12/25），能否和 9 折疊用未驗證",
      "history": [
       {
        "date": "2026-10-15",
@@ -619,6 +683,10 @@
       },
       {
        "date": "2026-10-21",
+       "price": 17820
+      },
+      {
+       "date": "2026-12-23",
        "price": 17820
       }
      ]
@@ -628,8 +696,8 @@
      "url": "https://www.tixteel.com/product/xt-grip-a-pair-of-53kg/",
      "price": 19800,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網原價、有貨（12/23）",
      "history": [
       {
        "date": "2026-10-15",
@@ -645,6 +713,10 @@
       },
       {
        "date": "2026-10-21",
+       "price": 19800
+      },
+      {
+       "date": "2026-12-23",
        "price": 19800
       }
      ]
@@ -655,7 +727,7 @@
      "price": 17820,
      "stock": "低庫存",
      "lastChecked": "2026-10-21 07:24",
-     "note": "標價 $17,820（原價 $19,800，9折）；目前套券後實付 $17,820（無可用券，免運，計算值）；10/25 試算 $15,768（賣場9.2折上限300＋商城9折上限2000，假設標價不變、券可疊用）；低庫存：約 4（數字不完全確定，10/21 07:22）",
+     "note": "12/23 讀不到蝦皮（瀏覽器未登入），此為 2026-10-21 的舊標價 $17,820，現價與套券後實付價未知",
      "history": [
       {
        "date": "2026-10-15",
@@ -678,7 +750,7 @@
    ],
    "prevCurrent": 17820,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "tixteel-grip-23kgsingle",
@@ -746,7 +818,7 @@
      "price": 4500,
      "stock": "有貨",
      "lastChecked": "2026-10-21 07:24",
-     "note": "標價 $4,500；目前套券後實付 $4,500（無可用券，免運，計算值）；10/25 試算 $3,780（賣場9.2折上限300＋商城9折上限2000，假設標價不變、券可疊用）；庫存顯示 50，可能是整個賣場合計（10/21 07:22）",
+     "note": "12/23 讀不到蝦皮（瀏覽器未登入），此為 2026-10-21 的舊標價 $4,500，現價與套券後實付價未知",
      "history": [
       {
        "date": "2026-10-15",
@@ -783,7 +855,7 @@
    "status": "無變化",
    "purchased": false,
    "note": "",
-   "lastChecked": "2026-10-21 07:24",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -800,6 +872,10 @@
     {
      "date": "2026-10-21",
      "price": 1100
+    },
+    {
+     "date": "2026-12-23",
+     "price": 1100
     }
    ],
    "lowest": 1000,
@@ -810,8 +886,8 @@
      "url": "https://www.tuk.com.tw/product/tixteel-1kg-plate/",
      "price": 1100,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "尚有庫存；Tixteel 官網同價 1100；槓片不適用十月餘暉滿萬9折",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "尚有庫存；Tixteel 官網同價 1100（12/23）",
      "history": [
       {
        "date": "2026-10-15",
@@ -828,6 +904,10 @@
       {
        "date": "2026-10-21",
        "price": 1100
+      },
+      {
+       "date": "2026-12-23",
+       "price": 1100
       }
      ]
     },
@@ -837,7 +917,7 @@
      "price": 1100,
      "stock": "低庫存",
      "lastChecked": "2026-10-21 07:24",
-     "note": "標價 $1,100；目前套券後實付 $1,100（無可用券，運費未確認，計算值；商品圖寫宅配 $490免運）；10/25 試算 $900（商城折$200 低消$1,000；未達賣場券低消 $2,500；假設標價不變；未含運費）；低庫存：約 3（10/21 07:22）",
+     "note": "12/23 讀不到蝦皮（瀏覽器未登入），此為 2026-10-21 的舊標價 $1,100，現價與套券後實付價未知",
      "history": [
       {
        "date": "2026-10-15",
@@ -860,7 +940,7 @@
    ],
    "prevCurrent": 1100,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "tixteel-plate-2.5kg",
@@ -874,7 +954,7 @@
    "status": "無變化",
    "purchased": false,
    "note": "",
-   "lastChecked": "2026-10-21 07:24",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -891,6 +971,10 @@
     {
      "date": "2026-10-21",
      "price": 1450
+    },
+    {
+     "date": "2026-12-23",
+     "price": 1450
     }
    ],
    "lowest": 1350,
@@ -901,8 +985,8 @@
      "url": "https://www.tuk.com.tw/product/tixteel-2-5kg-plate/",
      "price": 1450,
      "stock": "低庫存",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "庫存只剩 5（10/15 起即如此，10/21 早上仍 5）；Tixteel 官網同價 1450",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "庫存只剩 4（12/23；10/21 為 5）；Tixteel 官網同價 1450",
      "history": [
       {
        "date": "2026-10-15",
@@ -919,6 +1003,10 @@
       {
        "date": "2026-10-21",
        "price": 1450
+      },
+      {
+       "date": "2026-12-23",
+       "price": 1450
       }
      ]
     },
@@ -928,7 +1016,7 @@
      "price": 1450,
      "stock": "低庫存",
      "lastChecked": "2026-10-21 07:24",
-     "note": "標價 $1,450；目前套券後實付 $1,450（無可用券，運費未確認，計算值；商品圖寫宅配 $490免運）；10/25 試算 $1,250（商城折$200 低消$1,000；未達賣場券低消 $2,500；假設標價不變；未含運費）；低庫存：約 3（10/21 07:22）",
+     "note": "12/23 讀不到蝦皮（瀏覽器未登入），此為 2026-10-21 的舊標價 $1,450，現價與套券後實付價未知",
      "history": [
       {
        "date": "2026-10-15",
@@ -951,7 +1039,7 @@
    ],
    "prevCurrent": 1450,
    "prevStock": "低庫存",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "tixteel-plate-5kg",
@@ -965,7 +1053,7 @@
    "status": "無變化",
    "purchased": false,
    "note": "",
-   "lastChecked": "2026-10-21 07:24",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -982,6 +1070,10 @@
     {
      "date": "2026-10-21",
      "price": 2680
+    },
+    {
+     "date": "2026-12-23",
+     "price": 2680
     }
    ],
    "lowest": 2530,
@@ -992,8 +1084,8 @@
      "url": "https://www.tuk.com.tw/product/tixteel-5kg-plate/",
      "price": 2680,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "尚有庫存；Tixteel 官網同價 2680",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "尚有庫存；Tixteel 官網同價 2680（12/23）",
      "history": [
       {
        "date": "2026-10-15",
@@ -1010,6 +1102,10 @@
       {
        "date": "2026-10-21",
        "price": 2680
+      },
+      {
+       "date": "2026-12-23",
+       "price": 2680
       }
      ]
     },
@@ -1019,7 +1115,7 @@
      "price": 2680,
      "stock": "低庫存",
      "lastChecked": "2026-10-21 07:24",
-     "note": "標價 $2,680；目前套券後實付 $2,680（無可用券，運費未確認，計算值；商品圖寫宅配 $490免運）；10/25 試算 $2,219（賣場9.2折上限300 後再商城9折上限2000，假設標價不變、券可疊用；未含運費）；低庫存：約 3（10/21 07:22）",
+     "note": "12/23 讀不到蝦皮（瀏覽器未登入），此為 2026-10-21 的舊標價 $2,680，現價與套券後實付價未知",
      "history": [
       {
        "date": "2026-10-15",
@@ -1042,7 +1138,7 @@
    ],
    "prevCurrent": 2680,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "shopee-tuk-xtgrip",
@@ -1055,7 +1151,7 @@
    "stock": "有貨",
    "status": "無變化",
    "purchased": false,
-   "note": "價格區間 739–2680；槓片與官網同價；庫存 46",
+   "note": "12/23 讀不到蝦皮（瀏覽器未登入），此為 2026-10-20 的舊標價 $739，現價與套券後實付價未知",
    "lastChecked": "2026-10-20 07:28",
    "history": [
     {
@@ -1080,7 +1176,7 @@
      "price": 739,
      "stock": "有貨",
      "lastChecked": "2026-10-20 07:28",
-     "note": "蝦皮無法讀取（10/20 07:20 流量驗證擋住），沿用10/16標價；10/16 VIP 9折券已過期，套券後實付價未知",
+     "note": "12/23 讀不到蝦皮（瀏覽器未登入），此為 2026-10-20 的舊標價 $739，現價與套券後實付價未知",
      "history": [
       {
        "date": "2026-10-15",
@@ -1151,7 +1247,7 @@
    "status": "無變化",
    "purchased": false,
    "note": "PChome 標價 $899（原價 $1,500），約 NT$899/kg。舊資料 $499 是 500g 的價格，已更正。賣場內文規格寫 500g，但標題與價格為 1KG，下單前請確認。",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -1167,6 +1263,10 @@
     },
     {
      "date": "2026-10-21",
+     "price": 899
+    },
+    {
+     "date": "2026-12-23",
      "price": 899
     }
    ],
@@ -1178,8 +1278,8 @@
      "url": "https://24h.pchome.com.tw/prod/DBBZ17-A900K5L9Q",
      "price": 899,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "原價 $1,500；庫存 Qty=20（10/21）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "原價 $1,500；庫存 Qty=20（12/23）",
      "history": [
       {
        "date": "2026-10-15",
@@ -1196,13 +1296,17 @@
       {
        "date": "2026-10-21",
        "price": 899
+      },
+      {
+       "date": "2026-12-23",
+       "price": 899
       }
      ]
     }
    ],
    "prevCurrent": 899,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "satisfy-oakley-scar",
@@ -1211,12 +1315,12 @@
    "store": "Satisfy Running",
    "url": "https://www.satisfyrunning.com/products/satisfy-oakley-scar-falcon",
    "baseline": 6336,
-   "current": 6336,
-   "stock": "缺貨",
-   "status": "缺貨",
+   "current": 6543,
+   "stock": "有貨",
+   "status": "補貨",
    "purchased": false,
    "note": "官網標價 US$198；匯率約 32 折算；10/16 起售完，10/20 早上 Falcon/Silver 仍無貨",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -1233,6 +1337,10 @@
     {
      "date": "2026-10-21",
      "price": 6336
+    },
+    {
+     "date": "2026-12-23",
+     "price": 6543
     }
    ],
    "lowest": 6336,
@@ -1241,10 +1349,10 @@
     {
      "store": "Satisfy Running",
      "url": "https://www.satisfyrunning.com/products/satisfy-oakley-scar-falcon",
-     "price": 6336,
-     "stock": "缺貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 US$198；匯率約 32 折算；10/16 起售完，10/21 早上 Falcon 仍無貨",
+     "price": 6543,
+     "stock": "有貨",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 US$198；匯率 33.044（12/23）折算；Falcon 補貨，每人限購 1 副（12/23）",
      "history": [
       {
        "date": "2026-10-15",
@@ -1261,6 +1369,10 @@
       {
        "date": "2026-10-21",
        "price": 6336
+      },
+      {
+       "date": "2026-12-23",
+       "price": 6543
       }
      ]
     }
@@ -1269,7 +1381,7 @@
    "reason": "Satisfy×Oakley 聯名運動太陽眼鏡，官網 US$198（約 NT$6,336），辨識度高、跑者圈少見",
    "prevCurrent": 6336,
    "prevStock": "缺貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "ciele-vlv-halfzip-oak",
@@ -1278,12 +1390,12 @@
    "store": "Ciele",
    "url": "https://www.cieleathletics.com/products/m-vlvhalfzip-oak",
    "baseline": 5760,
-   "current": 5849,
+   "current": 5948,
    "stock": "有貨",
    "status": "無變化",
    "purchased": false,
    "note": "官網標價 US$180；匯率約 32 折算；Oak 色 XS–XL 有貨",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -1300,6 +1412,10 @@
     {
      "date": "2026-10-21",
      "price": 5849
+    },
+    {
+     "date": "2026-12-23",
+     "price": 5948
     }
    ],
    "lowest": 5760,
@@ -1308,10 +1424,10 @@
     {
      "store": "Ciele",
      "url": "https://www.cieleathletics.com/products/m-vlvhalfzip-oak",
-     "price": 5849,
+     "price": 5948,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 US$180；匯率 32.49（10/20）折算；Oak 色 XS–XL 有貨（10/21）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 US$180；匯率 33.044（12/23）折算；Oak S–XL 有貨、XS 售完（12/23）",
      "history": [
       {
        "date": "2026-10-15",
@@ -1328,15 +1444,19 @@
       {
        "date": "2026-10-21",
        "price": 5849
+      },
+      {
+       "date": "2026-12-23",
+       "price": 5948
       }
      ]
     }
    ],
    "pick": "unique",
    "reason": "加拿大跑者品牌招牌半拉鍊刷毛，官網 US$180（約 NT$5,760），剪裁與配色獨特、XS–XL 有貨",
-   "prevCurrent": 5760,
+   "prevCurrent": 5849,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "satisfy-techsilk-vest",
@@ -1345,12 +1465,12 @@
    "store": "Satisfy Running",
    "url": "https://www.satisfyrunning.com/products/techsilk-drift-cordura-5l-hydration-vest-black",
    "baseline": 8320,
-   "current": 8447,
+   "current": 8591,
    "stock": "有貨",
    "status": "無變化",
    "purchased": false,
    "note": "官網標價 US$260；S-M / L-XL 有貨；匯率約 32 折算",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-15",
@@ -1367,6 +1487,10 @@
     {
      "date": "2026-10-21",
      "price": 8447
+    },
+    {
+     "date": "2026-12-23",
+     "price": 8591
     }
    ],
    "lowest": 8320,
@@ -1375,10 +1499,10 @@
     {
      "store": "Satisfy Running",
      "url": "https://www.satisfyrunning.com/products/techsilk-drift-cordura-5l-hydration-vest-black",
-     "price": 8447,
+     "price": 8591,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 US$260；匯率 32.49（10/20）折算；S-M / L-XL 有貨；10/21 另上架 TECHSILK DRIFT VEST 新頁含 Falcon、Off-White 色",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 US$260；匯率 33.044（12/23）折算；S-M / L-XL 有貨（12/23）",
      "history": [
       {
        "date": "2026-10-15",
@@ -1395,15 +1519,19 @@
       {
        "date": "2026-10-21",
        "price": 8447
+      },
+      {
+       "date": "2026-12-23",
+       "price": 8591
       }
      ]
     }
    ],
    "pick": "unique",
    "reason": "Satisfy 越野水袋背心，Cordura 耐用料，官網 US$260（約 NT$8,320），小眾精品跑具",
-   "prevCurrent": 8320,
+   "prevCurrent": 8447,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "district-vision-paf-junya-racer-goji",
@@ -1412,12 +1540,12 @@
    "store": "District Vision",
    "url": "https://districtvision.com/products/dv-paf-junya-racer-goji-d-copper-mirror",
    "baseline": 12640,
-   "current": 12834,
+   "current": 13052,
    "stock": "有貨",
    "status": "無變化",
    "purchased": false,
    "note": "",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-16",
@@ -1430,6 +1558,10 @@
     {
      "date": "2026-10-21",
      "price": 12834
+    },
+    {
+     "date": "2026-12-23",
+     "price": 13052
     }
    ],
    "lowest": 12640,
@@ -1438,10 +1570,10 @@
     {
      "store": "District Vision",
      "url": "https://districtvision.com/products/dv-paf-junya-racer-goji-d-copper-mirror",
-     "price": 12834,
+     "price": 13052,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 US$395；匯率 32.49（10/20）折算；Goji 有貨（10/21）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 US$395；匯率 33.044（12/23）折算；Goji 有貨（12/23）",
      "history": [
       {
        "date": "2026-10-16",
@@ -1454,15 +1586,19 @@
       {
        "date": "2026-10-21",
        "price": 12834
+      },
+      {
+       "date": "2026-12-23",
+       "price": 13052
       }
      ]
     }
    ],
    "pick": "unique",
    "reason": "日本製跑步太陽眼鏡，和韓國品牌 PAF 聯名，鏡片是手工雕塑的，設計感很強；同系列其他配色都已售完，這款還有貨。原價 USD 395，以約 32 換算成台幣。",
-   "prevCurrent": 12640,
+   "prevCurrent": 12834,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "soar-hooded-wooltech-top-navy",
@@ -1471,12 +1607,12 @@
    "store": "Soar Running",
    "url": "https://www.soarrunning.com/products/sls7m-nav-hooded-wooltech-top-dark-navy",
    "baseline": 10500,
-   "current": 10500,
+   "current": 10557,
    "stock": "有貨",
    "status": "無變化",
    "purchased": false,
    "note": "官網標價 GBP 250；匯率約 42 折算；XS–XL 有貨（10/20）",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-16",
@@ -1489,6 +1625,10 @@
     {
      "date": "2026-10-21",
      "price": 10500
+    },
+    {
+     "date": "2026-12-23",
+     "price": 10557
     }
    ],
    "lowest": 10500,
@@ -1497,10 +1637,10 @@
     {
      "store": "Soar Running",
      "url": "https://www.soarrunning.com/products/sls7m-nav-hooded-wooltech-top-dark-navy",
-     "price": 10500,
+     "price": 10557,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 GBP 250；匯率約 42 折算；XS–XL 有貨（XXL 缺）（10/21）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 GBP 250；匯率 42.228（12/23）折算；S–L 等尺寸有貨（12/23）",
      "history": [
       {
        "date": "2026-10-16",
@@ -1513,6 +1653,10 @@
       {
        "date": "2026-10-21",
        "price": 10500
+      },
+      {
+       "date": "2026-12-23",
+       "price": 10557
       }
      ]
     }
@@ -1521,7 +1665,7 @@
    "reason": "英國高階跑步品牌，連帽上衣以美麗諾羊毛為底，胸前加防風織片，剪裁貼身，適合秋冬晨跑與越野；XS–XL 有貨。原價 GBP 250，以約 42 換算成台幣。",
    "prevCurrent": 10500,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "asrv-ballistic-weave-25l-duffle",
@@ -1530,12 +1674,12 @@
    "store": "ASRV",
    "url": "https://www.asrv.com/products/1157-ballistic-weave-25l-duffle-bag-black",
    "baseline": 6976,
-   "current": 7083,
+   "current": 7204,
    "stock": "有貨",
    "status": "無變化",
    "purchased": false,
    "note": "",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-16",
@@ -1548,6 +1692,10 @@
     {
      "date": "2026-10-21",
      "price": 7083
+    },
+    {
+     "date": "2026-12-23",
+     "price": 7204
     }
    ],
    "lowest": 6976,
@@ -1556,10 +1704,10 @@
     {
      "store": "ASRV",
      "url": "https://www.asrv.com/products/1157-ballistic-weave-25l-duffle-bag-black",
-     "price": 7083,
+     "price": 7204,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 US$218；匯率 32.49（10/20）折算；有貨（庫存 24，10/21）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 US$218；匯率 33.044（12/23）折算；有貨（12/23）",
      "history": [
       {
        "date": "2026-10-16",
@@ -1572,15 +1720,19 @@
       {
        "date": "2026-10-21",
        "price": 7083
+      },
+      {
+       "date": "2026-12-23",
+       "price": 7204
       }
      ]
     }
    ],
    "pick": "unique",
    "reason": "美國高階訓練品牌 ASRV 的彈道尼龍健身袋，耐磨又有俐落科技感，適合每天帶去健身房；有貨。原價 USD 218，以約 32 換算成台幣。",
-   "prevCurrent": 6976,
+   "prevCurrent": 7083,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "bandit-hitaisho-zip-pullover-black",
@@ -1589,12 +1741,12 @@
    "store": "Bandit Running",
    "url": "https://banditrunning.com/products/mens-hitaisho%E2%84%A2-asymmetric-zip-pullover",
    "baseline": 6407,
-   "current": 6433,
+   "current": 6543,
    "stock": "低庫存",
    "status": "無變化",
    "purchased": false,
    "note": "官網標價 US$198；匯率 32.36（10/16）折算；黑色 XS/S/M、Cocoa S/XL 有貨",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-16",
@@ -1607,6 +1759,10 @@
     {
      "date": "2026-10-21",
      "price": 6433
+    },
+    {
+     "date": "2026-12-23",
+     "price": 6543
     }
    ],
    "lowest": 6407,
@@ -1615,10 +1771,10 @@
     {
      "store": "Bandit Running",
      "url": "https://banditrunning.com/products/mens-hitaisho%E2%84%A2-asymmetric-zip-pullover",
-     "price": 6433,
+     "price": 6543,
      "stock": "低庫存",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 US$198；匯率 32.49（10/20）折算；10/21 早上剩黑 XS、Cocoa S、Cocoa XL（Cocoa S 回補）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 US$198；匯率 33.044（12/23）折算；只剩 Cocoa S，黑色全售完（12/23）",
      "history": [
       {
        "date": "2026-10-16",
@@ -1631,15 +1787,19 @@
       {
        "date": "2026-10-21",
        "price": 6433
+      },
+      {
+       "date": "2026-12-23",
+       "price": 6543
       }
      ]
     }
    ],
    "pick": "unique",
    "reason": "紐約跑團品牌 Bandit 的日式不對稱斜拉鍊跑步套頭衫，剪裁和拉鍊設計很少見，秋冬晨跑可直接當外層；10/20 黑色只剩 XS、Cocoa 只剩 XL。原價 USD 198，以約 32.36 換算成台幣。",
-   "prevCurrent": 6407,
+   "prevCurrent": 6433,
    "prevStock": "低庫存",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "sansan-breeze-hooded-windbreaker-darkgrey",
@@ -1648,16 +1808,20 @@
    "store": "San San Gear",
    "url": "https://sansangear.com/products/breeze-hooded-windbreaker-dark-grey",
    "baseline": 6483,
-   "current": 6483,
+   "current": 6668,
    "stock": "有貨",
    "status": "無變化",
    "purchased": false,
    "note": "官網標價 KRW 269,000；匯率 0.0241（10/16）折算；尺寸 1/2/3 有貨",
-   "lastChecked": "2026-10-16 12:25",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-16",
      "price": 6483
+    },
+    {
+     "date": "2026-12-23",
+     "price": 6668
     }
    ],
    "lowest": 6483,
@@ -1666,14 +1830,18 @@
     {
      "store": "San San Gear",
      "url": "https://sansangear.com/products/breeze-hooded-windbreaker-dark-grey",
-     "price": 6483,
+     "price": 6668,
      "stock": "有貨",
-     "lastChecked": "2026-10-16 12:25",
-     "note": "官網標價 KRW 269,000；匯率 0.0241（10/16）折算；尺寸 1/2/3 有貨",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 KRW 269,000；匯率 0.0248（12/23）折算；尺寸 1/2/3 有貨（12/23）",
      "history": [
       {
        "date": "2026-10-16",
        "price": 6483
+      },
+      {
+       "date": "2026-12-23",
+       "price": 6668
       }
      ]
     }
@@ -1682,7 +1850,7 @@
    "reason": "韓國首爾高階跑步品牌 San San Gear 的可收納輕量連帽風衣，KAJIF 撥水尼龍、腋下打孔透氣、反光 logo，剪裁可搭跑步背心，風格和 NESCL 相近；1–3 號都有貨。原價 KRW 269,000，以約 0.0241 換算成台幣。",
    "prevCurrent": 6483,
    "prevStock": "有貨",
-   "runKey": "2026-10-16 PM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "norda-000-bd-obsidian-m",
@@ -1691,12 +1859,12 @@
    "store": "norda",
    "url": "https://nordarun.com/products/000-m-norda-x-bd-obsidian",
    "baseline": 9546,
-   "current": 9585,
+   "current": 9748,
    "stock": "有貨",
    "status": "無變化",
    "purchased": false,
    "note": "官網標價 US$295；匯率 32.36（10/16）折算；M8–M10、M11、M15 有貨（10/20）",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-16",
@@ -1709,6 +1877,10 @@
     {
      "date": "2026-10-21",
      "price": 9585
+    },
+    {
+     "date": "2026-12-23",
+     "price": 9748
     }
    ],
    "lowest": 9546,
@@ -1717,10 +1889,10 @@
     {
      "store": "norda",
      "url": "https://nordarun.com/products/000-m-norda-x-bd-obsidian",
-     "price": 9585,
+     "price": 9748,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 US$295；匯率 32.49（10/20）折算；M8–M15 全尺寸有貨（10/21）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 US$295；匯率 33.044（12/23）折算；M8–M15 有貨（12/23）",
      "history": [
       {
        "date": "2026-10-16",
@@ -1733,15 +1905,19 @@
       {
        "date": "2026-10-21",
        "price": 9585
+      },
+      {
+       "date": "2026-12-23",
+       "price": 9748
       }
      ]
     }
    ],
    "pick": "unique",
    "reason": "加拿大越野跑鞋品牌 norda 和 Black Diamond 的聯名款，鞋面用 Dyneema 超高強度纖維、Vibram 鞋底，做工和耐用度都是頂級，黑曜石配色低調耐看；美碼 M8–M11 多數有貨。原價 USD 295，以約 32.36 換算成台幣。",
-   "prevCurrent": 9546,
+   "prevCurrent": 9585,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "represent-247-trail-windbreaker-graphene",
@@ -1750,12 +1926,12 @@
    "store": "Represent",
    "url": "https://representclo.com/products/247-trail-windbreaker-graphene",
    "baseline": 6489,
-   "current": 6498,
-   "stock": "有貨",
-   "status": "無變化",
+   "current": 6609,
+   "stock": "缺貨",
+   "status": "缺貨",
    "purchased": false,
    "note": "官網標價 US$200；匯率 32.45（10/19）折算；M–XXL 有貨",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-20",
@@ -1764,6 +1940,10 @@
     {
      "date": "2026-10-21",
      "price": 6498
+    },
+    {
+     "date": "2026-12-23",
+     "price": 6609
     }
    ],
    "lowest": 6489,
@@ -1772,10 +1952,10 @@
     {
      "store": "Represent",
      "url": "https://representclo.com/products/247-trail-windbreaker-graphene",
-     "price": 6498,
-     "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 US$200；匯率 32.49（10/20）折算；M–XXL 有貨（10/21）",
+     "price": 6609,
+     "stock": "缺貨",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 US$200；匯率 33.044（12/23）折算；全尺寸售完（12/23）",
      "history": [
       {
        "date": "2026-10-20",
@@ -1784,15 +1964,19 @@
       {
        "date": "2026-10-21",
        "price": 6498
+      },
+      {
+       "date": "2026-12-23",
+       "price": 6609
       }
      ]
     }
    ],
    "pick": "unique",
    "reason": "英國高階訓練品牌 Represent 的 247 線 FW26 越野系列風衣，水洗感尼龍、DWR 撥水、腋下透氣、三片式可調帽，boxy 拉克蘭剪裁很有型，秋冬戶外跑或去健身房當外層都適合；M–XXL 有貨。原價 USD 200，以約 32.45 換算成台幣。",
-   "prevCurrent": 6489,
+   "prevCurrent": 6498,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "janji-pinnacle-3l-rain-shell-midnight",
@@ -1801,12 +1985,12 @@
    "store": "Janji",
    "url": "https://janji.com/products/unisex-pinnacle-3l-rain-shell",
    "baseline": 9670,
-   "current": 9682,
+   "current": 9847,
    "stock": "有貨",
    "status": "無變化",
    "purchased": false,
    "note": "官網標價 US$298；匯率 32.45（10/19）折算；Midnight XS–XL、Brine S–XL 有貨",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-20",
@@ -1815,6 +1999,10 @@
     {
      "date": "2026-10-21",
      "price": 9682
+    },
+    {
+     "date": "2026-12-23",
+     "price": 9847
     }
    ],
    "lowest": 9670,
@@ -1823,10 +2011,10 @@
     {
      "store": "Janji",
      "url": "https://janji.com/products/unisex-pinnacle-3l-rain-shell",
-     "price": 9682,
+     "price": 9847,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 US$298；匯率 32.49（10/20）折算；Midnight XS–XL 各 4、Brine S–XL 有貨",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 US$298；匯率 33.044（12/23）折算；Midnight XS–XL、Brine M–XL 有貨（12/23）",
      "history": [
       {
        "date": "2026-10-20",
@@ -1835,15 +2023,19 @@
       {
        "date": "2026-10-21",
        "price": 9682
+      },
+      {
+       "date": "2026-12-23",
+       "price": 9847
       }
      ]
     }
    ],
    "pick": "unique",
    "reason": "美國跑步品牌 Janji 10 月新出的 3 層防水跑步外套，71gsm 超輕、20K/25K 防水透氣、符合 UTMB 強制裝備，胸前雙向拉鍊可直接拿背心裡的水和補給，背後褶片可罩住跑步背心，設計細節少見；Midnight XS–XL 有貨。原價 USD 298，以約 32.45 換算成台幣。",
-   "prevCurrent": 9670,
+   "prevCurrent": 9682,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "satisfy-mothtech-long-tee-faded-black",
@@ -1852,12 +2044,12 @@
    "store": "Satisfy Running",
    "url": "https://www.satisfyrunning.com/products/mothtech-long-tee-faded-black",
    "baseline": 5192,
-   "current": 5198,
+   "current": 5287,
    "stock": "有貨",
    "status": "無變化",
    "purchased": false,
    "note": "官網標價 US$160；匯率 32.45（10/19）折算；S–XL 有貨（XS 缺）",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-20",
@@ -1866,6 +2058,10 @@
     {
      "date": "2026-10-21",
      "price": 5198
+    },
+    {
+     "date": "2026-12-23",
+     "price": 5287
     }
    ],
    "lowest": 5192,
@@ -1874,10 +2070,10 @@
     {
      "store": "Satisfy Running",
      "url": "https://www.satisfyrunning.com/products/mothtech-long-tee-faded-black",
-     "price": 5198,
+     "price": 5287,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 US$160；匯率 32.49（10/20）折算；S–XL 有貨（XS 缺）（10/21）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 US$160；匯率 33.044（12/23）折算；M–XL 有貨，S 售完（12/23）",
      "history": [
       {
        "date": "2026-10-20",
@@ -1886,15 +2082,19 @@
       {
        "date": "2026-10-21",
        "price": 5198
+      },
+      {
+       "date": "2026-12-23",
+       "price": 5287
       }
      ]
     }
    ],
    "pick": "unique",
    "reason": "Satisfy 招牌蟲蛀破洞設計（依身體散熱分區打孔），葡萄牙有機精梳棉；設計辨識度高，和既有 Satisfy/Ciele 技術跑步上衣同路線",
-   "prevCurrent": 5192,
+   "prevCurrent": 5198,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "hmg-daybreak-22",
@@ -1903,12 +2103,12 @@
    "store": "Hyperlite Mountain Gear",
    "url": "https://hyperlitemountaingear.com/products/daybreak-22",
    "baseline": 7788,
-   "current": 7798,
+   "current": 7931,
    "stock": "有貨",
    "status": "無變化",
    "purchased": false,
    "note": "官網標價 US$240；匯率 32.45（10/19）折算；黑/白皆有貨（10/20）",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-20",
@@ -1917,6 +2117,10 @@
     {
      "date": "2026-10-21",
      "price": 7798
+    },
+    {
+     "date": "2026-12-23",
+     "price": 7931
     }
    ],
    "lowest": 7788,
@@ -1925,10 +2129,10 @@
     {
      "store": "Hyperlite Mountain Gear",
      "url": "https://hyperlitemountaingear.com/products/daybreak-22",
-     "price": 7798,
+     "price": 7931,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 US$240；匯率 32.49（10/20）折算；黑/白皆有貨（10/21）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 US$240；匯率 33.044（12/23）折算；黑/白皆有貨（12/23）",
      "history": [
       {
        "date": "2026-10-20",
@@ -1937,15 +2141,19 @@
       {
        "date": "2026-10-21",
        "price": 7798
+      },
+      {
+       "date": "2026-12-23",
+       "price": 7931
       }
      ]
     }
    ],
    "pick": "unique",
    "reason": "美國緬因超輕量小眾品牌，Dyneema 複合布 100% 防水、544g、22L 蛤殼式開口可放 17 吋筆電；官網評價 4.6/5（38 則），通勤和登山都能用",
-   "prevCurrent": 7788,
+   "prevCurrent": 7798,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "roa-kuna-trail-black",
@@ -1954,32 +2162,40 @@
    "store": "ROA",
    "url": "https://www.roa-hiking.com/products/roa-footwear-kuna-trail-black-j346925",
    "baseline": 8383,
-   "current": 8383,
+   "current": 8132,
    "stock": "有貨",
    "status": "無變化",
    "purchased": false,
    "note": "官網標價 EUR 230；匯率 36.45（10/20）折算；EU 36–46 全尺寸有貨（10/21）",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-21",
      "price": 8383
+    },
+    {
+     "date": "2026-12-23",
+     "price": 8132
     }
    ],
-   "lowest": 8383,
+   "lowest": 8132,
    "target": null,
    "offers": [
     {
      "store": "ROA",
      "url": "https://www.roa-hiking.com/products/roa-footwear-kuna-trail-black-j346925",
-     "price": 8383,
+     "price": 8132,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 EUR 230；匯率 36.45（10/20）折算；EU 36–46 全尺寸有貨（10/21）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 EUR 230；匯率 35.355（12/23）折算；只剩 EU 43–46（12/23）",
      "history": [
       {
        "date": "2026-10-21",
        "price": 8383
+      },
+      {
+       "date": "2026-12-23",
+       "price": 8132
       }
      ]
     }
@@ -1988,7 +2204,7 @@
    "reason": "義大利小眾戶外品牌 ROA，黑色提花鞋面配 Vibram Traction Lug + XS Trek Evo 大底、4.5mm 齒紋與 Ortholite X-40 鞋墊；造型低調有辨識度，越野和日常都能穿",
    "prevCurrent": 8383,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "tenthousand-tactical-overzip-fde",
@@ -1998,14 +2214,18 @@
    "url": "https://www.tenthousand.cc/products/tactical-over-zip",
    "baseline": 5783,
    "current": 5783,
-   "stock": "有貨",
-   "status": "無變化",
+   "stock": "缺貨",
+   "status": "缺貨",
    "purchased": false,
    "note": "官網標價 US$178；匯率 32.49（10/20）折算；XS/S/L/XL 有貨（M、XXL 缺）（10/21）",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-21",
+     "price": 5783
+    },
+    {
+     "date": "2026-12-23",
      "price": 5783
     }
    ],
@@ -2016,12 +2236,16 @@
      "store": "Ten Thousand",
      "url": "https://www.tenthousand.cc/products/tactical-over-zip",
      "price": 5783,
-     "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 US$178；匯率 32.49（10/20）折算；XS/S/L/XL 有貨（M、XXL 缺）（10/21）",
+     "stock": "缺貨",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "商品頁已下架（404），站內搜尋也找不到；價格為 10/21 最後紀錄",
      "history": [
       {
        "date": "2026-10-21",
+       "price": 5783
+      },
+      {
+       "date": "2026-12-23",
        "price": 5783
       }
      ]
@@ -2031,7 +2255,7 @@
    "reason": "美國訓練品牌 Ten Thousand 的戰術中層，表面陶瓷印花耐磨、刷毛彈性布調溫，收納口袋設計完整；重訓和戶外都適用，大地色質感好",
    "prevCurrent": 5783,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
   },
   {
    "id": "vaer-topo-solar-hiker-navy",
@@ -2040,16 +2264,20 @@
    "store": "Topo Designs",
    "url": "https://topodesigns.com/products/vaer-x-topo-designs-x-worn-wound-solar-hiker-kit-navy",
    "baseline": 12314,
-   "current": 12314,
+   "current": 12524,
    "stock": "有貨",
    "status": "無變化",
    "purchased": false,
    "note": "官網標價 US$379；匯率 32.49（10/20）折算；2026 限量版，10/19 上架，有貨（10/21）",
-   "lastChecked": "2026-10-21 07:23",
+   "lastChecked": "2026-12-23 07:29",
    "history": [
     {
      "date": "2026-10-21",
      "price": 12314
+    },
+    {
+     "date": "2026-12-23",
+     "price": 12524
     }
    ],
    "lowest": 12314,
@@ -2058,14 +2286,18 @@
     {
      "store": "Topo Designs",
      "url": "https://topodesigns.com/products/vaer-x-topo-designs-x-worn-wound-solar-hiker-kit-navy",
-     "price": 12314,
+     "price": 12524,
      "stock": "有貨",
-     "lastChecked": "2026-10-21 07:23",
-     "note": "官網標價 US$379；匯率 32.49（10/20）折算；2026 限量版，10/19 上架，有貨（10/21）",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 US$379；匯率 33.044（12/23）折算；有貨（12/23）",
      "history": [
       {
        "date": "2026-10-21",
        "price": 12314
+      },
+      {
+       "date": "2026-12-23",
+       "price": 12524
       }
      ]
     }
@@ -2074,7 +2306,93 @@
    "reason": "三方聯名限量款：VAER 39mm 太陽能野戰錶，200m 防水、夜光數字、雙刻度錶圈，附 Topo 錶帶與 EDC 收納包；設計完整，戶外訓練都能戴",
    "prevCurrent": 12314,
    "prevStock": "有貨",
-   "runKey": "2026-10-21 AM"
+   "runKey": "2026-12-23 AM"
+  },
+  {
+   "id": "speedland-saysky-rxsky-yellow-flower",
+   "name": "Speedland x Saysky RX:SKY 越野跑鞋 - Yellow Flower",
+   "category": "服飾",
+   "store": "Saysky",
+   "url": "https://saysky.com/products/speedland-x-saysky-rx-sky-yellow-flower-1067-zm75002",
+   "baseline": 9546,
+   "current": 9546,
+   "stock": "有貨",
+   "status": "無變化",
+   "purchased": false,
+   "note": "官網標價 EUR 270；匯率 35.355（12/23）折算；不適用折扣碼",
+   "lastChecked": "2026-12-23 07:29",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "price": 9546
+    }
+   ],
+   "lowest": 9546,
+   "target": null,
+   "offers": [
+    {
+     "store": "Saysky",
+     "url": "https://saysky.com/products/speedland-x-saysky-rx-sky-yellow-flower-1067-zm75002",
+     "price": 9546,
+     "stock": "有貨",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 EUR 270；匯率 35.355（12/23）折算；不適用折扣碼",
+     "history": [
+      {
+       "date": "2026-12-23",
+       "price": 9546
+      }
+     ]
+    }
+   ],
+   "pick": "unique",
+   "reason": "美國小眾越野鞋品牌 Speedland 和丹麥 Saysky 聯名，12/16 上架；雙 BOA 旋鈕、可拆碳板與中底、夜光細節，官網標 250g；EU 37–49 多數尺寸有貨",
+   "prevCurrent": 9546,
+   "prevStock": "有貨",
+   "runKey": "2026-12-23 AM"
+  },
+  {
+   "id": "roa-sella-vectran-brown",
+   "name": "ROA Sella Vectran - Bitter Chocolate",
+   "category": "服飾",
+   "store": "ROA",
+   "url": "https://www.roa-hiking.com/products/roa-footwear-sella-vectran-brown-j356239",
+   "baseline": 8803,
+   "current": 8803,
+   "stock": "有貨",
+   "status": "無變化",
+   "purchased": false,
+   "note": "官網標價 EUR 249；匯率 35.355（12/23）折算；EU 36–46 有貨",
+   "lastChecked": "2026-12-23 07:29",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "price": 8803
+    }
+   ],
+   "lowest": 8803,
+   "target": null,
+   "offers": [
+    {
+     "store": "ROA",
+     "url": "https://www.roa-hiking.com/products/roa-footwear-sella-vectran-brown-j356239",
+     "price": 8803,
+     "stock": "有貨",
+     "lastChecked": "2026-12-23 07:29",
+     "note": "官網標價 EUR 249；匯率 35.355（12/23）折算；EU 36–46 有貨",
+     "history": [
+      {
+       "date": "2026-12-23",
+       "price": 8803
+      }
+     ]
+    }
+   ],
+   "pick": "unique",
+   "reason": "義大利小眾戶外品牌 ROA，12/16 上架；Proweave 高強度織面、Vibram Megagrip 大底、OrthoLite 鞋墊，深棕色日常和健行都好搭；EU 36–46 全有貨",
+   "prevCurrent": 8803,
+   "prevStock": "有貨",
+   "runKey": "2026-12-23 AM"
   }
  ]
 }

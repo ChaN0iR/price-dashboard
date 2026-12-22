@@ -1,6 +1,146 @@
 {
  "log": [
   {
+   "date": "2026-12-23 07:29",
+   "id": "roa-sella-vectran-brown",
+   "name": "ROA Sella Vectran - Bitter Chocolate",
+   "type": "新增",
+   "text": "新增追蹤 NT$8803（獨特精選）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "speedland-saysky-rxsky-yellow-flower",
+   "name": "Speedland x Saysky RX:SKY 越野跑鞋 - Yellow Flower",
+   "type": "新增",
+   "text": "新增追蹤 NT$9546（獨特精選）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "sansan-breeze-hooded-windbreaker-darkgrey",
+   "name": "San San Gear BREEZE Hooded Windbreaker - Dark Grey",
+   "type": "價格",
+   "text": "San San Gear 報價 NT$6483 → NT$6668；最低價 NT$6483 → NT$6668（San San Gear）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "tenthousand-tactical-overzip-fde",
+   "name": "Ten Thousand Tactical Overzip - Flat Dark Earth",
+   "type": "狀態",
+   "text": "庫存 有貨 → 缺貨；狀態 無變化 → 缺貨"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "vaer-topo-solar-hiker-navy",
+   "name": "VAER x Topo Designs x Worn & Wound Solar Hiker Kit - Navy",
+   "type": "價格",
+   "text": "Topo Designs 報價 NT$12314 → NT$12524；最低價 NT$12314 → NT$12524（Topo Designs）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "roa-kuna-trail-black",
+   "name": "ROA Kuna Trail - Black",
+   "type": "價格",
+   "text": "ROA 報價 NT$8383 → NT$8132；最低價 NT$8383 → NT$8132（ROA）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "hmg-daybreak-22",
+   "name": "Hyperlite Mountain Gear Daybreak 22 - Black",
+   "type": "價格",
+   "text": "Hyperlite Mountain Gear 報價 NT$7798 → NT$7931；最低價 NT$7798 → NT$7931（Hyperlite Mountain Gear）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "satisfy-mothtech-long-tee-faded-black",
+   "name": "Satisfy MothTech Long Tee - Faded Black",
+   "type": "價格",
+   "text": "Satisfy Running 報價 NT$5198 → NT$5287；最低價 NT$5198 → NT$5287（Satisfy Running）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "janji-pinnacle-3l-rain-shell-midnight",
+   "name": "Janji Unisex Pinnacle 3L Rain Shell - Midnight",
+   "type": "價格",
+   "text": "Janji 報價 NT$9682 → NT$9847；最低價 NT$9682 → NT$9847（Janji）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "represent-247-trail-windbreaker-graphene",
+   "name": "Represent 247 Trail Windbreaker - Graphene",
+   "type": "價格",
+   "text": "Represent 報價 NT$6498 → NT$6609；最低價 NT$6498 → NT$6609（Represent）；庫存 有貨 → 缺貨；狀態 無變化 → 缺貨"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "norda-000-bd-obsidian-m",
+   "name": "norda 000 x Black Diamond - Men's Obsidian",
+   "type": "價格",
+   "text": "norda 報價 NT$9585 → NT$9748；最低價 NT$9585 → NT$9748（norda）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "bandit-hitaisho-zip-pullover-black",
+   "name": "Bandit Running Men's Hitaishō Asymmetric Zip Pullover - Black",
+   "type": "價格",
+   "text": "Bandit Running 報價 NT$6433 → NT$6543；最低價 NT$6433 → NT$6543（Bandit Running）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "asrv-ballistic-weave-25l-duffle",
+   "name": "ASRV 1157. Ballistic-Weave 25L Duffle Bag - Black",
+   "type": "價格",
+   "text": "ASRV 報價 NT$7083 → NT$7204；最低價 NT$7083 → NT$7204（ASRV）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "soar-hooded-wooltech-top-navy",
+   "name": "Soar Running Men's Hooded WoolTech Top - Dark Navy",
+   "type": "價格",
+   "text": "Soar Running 報價 NT$10500 → NT$10557；最低價 NT$10500 → NT$10557（Soar Running）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "district-vision-paf-junya-racer-goji",
+   "name": "District Vision x Post Archive Faction Junya Racer - Goji, D+ Copper Mirror",
+   "type": "價格",
+   "text": "District Vision 報價 NT$12834 → NT$13052；最低價 NT$12834 → NT$13052（District Vision）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "satisfy-techsilk-vest",
+   "name": "Satisfy TechSilk Drift Cordura 5L 水袋背心",
+   "type": "價格",
+   "text": "Satisfy Running 報價 NT$8447 → NT$8591；最低價 NT$8447 → NT$8591（Satisfy Running）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "ciele-vlv-halfzip-oak",
+   "name": "Ciele VLV Halfzip（Oak）",
+   "type": "價格",
+   "text": "Ciele 報價 NT$5849 → NT$5948；最低價 NT$5849 → NT$5948（Ciele）"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "satisfy-oakley-scar",
+   "name": "SATISFY × Oakley Scar 太陽眼鏡",
+   "type": "價格",
+   "text": "Satisfy Running 報價 NT$6336 → NT$6543；最低價 NT$6336 → NT$6543（Satisfy Running）；庫存 缺貨 → 有貨；狀態 缺貨 → 補貨"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "tixteel-grip-23kgpair",
+   "name": "Tixteel XT-GRIP 啞鈴 23kg 一對",
+   "type": "價格",
+   "text": "TUK 官網 報價 NT$8800 → NT$8300；最低價 NT$8800 → NT$8300（TUK 官網）；狀態 無變化 → 降價"
+  },
+  {
+   "date": "2026-12-23 07:29",
+   "id": "mrhsia-busan-m",
+   "name": "MR.HSIA 釜山男子長板大衣 棕 M",
+   "type": "價格",
+   "text": "MR.HSIA 報價 NT$2380 → NT$2798；最低價 NT$2380 → NT$2798（MR.HSIA）"
+  },
+  {
    "date": "2026-10-21 07:23",
    "id": "vaer-topo-solar-hiker-navy",
    "name": "VAER x Topo Designs x Worn & Wound Solar Hiker Kit - Navy",

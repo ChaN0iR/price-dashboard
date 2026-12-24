@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 07:28",
+ "updated": "2026-12-25 07:29",
  "items": [
   {
    "id": "mrhsia-busan-m",
@@ -2304,10 +2304,10 @@
    "baseline": 6489,
    "current": 6609,
    "stock": "缺貨",
-   "status": "無變化",
+   "status": "缺貨",
    "purchased": false,
    "note": "官網標價 US$200；匯率 33.044（12/23）折算；全尺寸售完（12/24）",
-   "lastChecked": "2026-12-25 07:28",
+   "lastChecked": "2026-12-25 07:29",
    "history": [
     {
      "date": "2026-10-20",
@@ -2338,7 +2338,7 @@
      "url": "https://representclo.com/products/247-trail-windbreaker-graphene",
      "price": 6609,
      "stock": "缺貨",
-     "lastChecked": "2026-12-25 07:28",
+     "lastChecked": "2026-12-25 07:29",
      "note": "官網標價 US$200；匯率 33.044（12/23）折算；全尺寸售完（12/25）",
      "history": [
       {
